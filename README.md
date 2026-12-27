@@ -14,7 +14,7 @@ git clone https://github.com/S4LMUN/Percentage.git
 Run the script from your terminal by passing two integer arguments: the **part** and the **base**.
 
 ```bash
-python main.py <part> <base>
+python Percentage.py <part> <base>
 ```
 
 ## Example
@@ -22,7 +22,7 @@ python main.py <part> <base>
 To calculate what percentage 25 is of 200:
 
 ```bash
-python main.py 25 200
+python Percentage.py 25 200
 ```
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/103faa6c-4864-408e-b695-f1218e049a0d" />
@@ -36,5 +36,5 @@ To run the script from anywhere without typing `python` and the full file path e
 Add the following line to your shell configuration file (`~/.bashrc`, `~/.zshrc`, or `~/.bash_profile`):
 
 ```bash
-alias percent="python {path where you put it}/percentage/main.py"
+alias percent="python ~/Percentage/Percentage.py"
 ```
