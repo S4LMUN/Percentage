@@ -13,7 +13,7 @@ args = parser.parse_args()
 #calculate
 
 def calculate(part,base):
-    if base > 0:
+    if base != 0:
         result = part * 100 / base
         return result
     else:
@@ -33,12 +33,10 @@ def output_result(part,base,result):
     print()
 
 def output(part,base,result):
-    if result:
-        art.percent_asciiart()
+    art.percent_asciiart()
+    if result is not None:
         output_result(part,base,result)
-
     else:
-        art.percent_asciiart()
         art.error_asciiart()
 
 #run
