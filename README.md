@@ -22,7 +22,7 @@ python percentage.py <part> <base>
 To calculate what percentage 25 is of 200:
 
 ```bash
-python Percentage.py 25 200
+python percentage.py 25 200
 ```
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/103faa6c-4864-408e-b695-f1218e049a0d" />
